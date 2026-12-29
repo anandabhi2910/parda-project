@@ -1,0 +1,907 @@
+{
+ "presidio_default": {
+  "test": {
+   "entities_hidden": 0.5,
+   "messages_leaking": 0.5451263537906137,
+   "leaking_ci95": [
+    0.5090252707581228,
+    0.5788206979542719
+   ],
+   "ordinary_text_hidden": 0.31859432322842246,
+   "harmless_messages_touched": [
+    99,
+    169
+   ],
+   "per_type": {
+    "AADHAAR": [
+     13,
+     75
+    ],
+    "ACCOUNT": [
+     2,
+     37
+    ],
+    "ADDRESS": [
+     4,
+     158
+    ],
+    "CARD": [
+     46,
+     46
+    ],
+    "DOB": [
+     33,
+     65
+    ],
+    "EMAIL": [
+     27,
+     27
+    ],
+    "IFSC": [
+     2,
+     37
+    ],
+    "NAME": [
+     256,
+     360
+    ],
+    "PAN": [
+     14,
+     118
+    ],
+    "PHONE": [
+     130,
+     130
+    ],
+    "UPI": [
+     15,
+     31
+    ]
+   },
+   "ms_p50": 6.560520999983055,
+   "ms_p95": 8.599921000040922
+  },
+  "hard": {
+   "entities_hidden": 0.6595744680851063,
+   "messages_leaking": 0.4054054054054054,
+   "leaking_ci95": [
+    0.2432432432432432,
+    0.5675675675675675
+   ],
+   "ordinary_text_hidden": 0.3529718456725756,
+   "harmless_messages_touched": [
+    19,
+    23
+   ],
+   "per_type": {
+    "AADHAAR": [
+     0,
+     1
+    ],
+    "ACCOUNT": [
+     0,
+     2
+    ],
+    "ADDRESS": [
+     2,
+     7
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     1,
+     2
+    ],
+    "EMAIL": [
+     2,
+     2
+    ],
+    "IFSC": [
+     0,
+     1
+    ],
+    "NAME": [
+     19,
+     23
+    ],
+    "PAN": [
+     0,
+     1
+    ],
+    "PHONE": [
+     5,
+     6
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 7.06370499995046,
+   "ms_p95": 8.715667999922516
+  },
+  "final": {
+   "entities_hidden": 0.6052631578947368,
+   "messages_leaking": 0.40625,
+   "leaking_ci95": [
+    0.25,
+    0.59375
+   ],
+   "ordinary_text_hidden": 0.33260393873085337,
+   "harmless_messages_touched": [
+    16,
+    20
+   ],
+   "per_type": {
+    "AADHAAR": [
+     0,
+     1
+    ],
+    "ACCOUNT": [
+     0,
+     1
+    ],
+    "ADDRESS": [
+     2,
+     6
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     0,
+     2
+    ],
+    "EMAIL": [
+     1,
+     1
+    ],
+    "NAME": [
+     15,
+     19
+    ],
+    "PAN": [
+     0,
+     2
+    ],
+    "PHONE": [
+     4,
+     4
+    ],
+    "UPI": [
+     0,
+     1
+    ]
+   },
+   "ms_p50": 6.96453599994129,
+   "ms_p95": 10.697066999910021
+  }
+ },
+ "presidio_india": {
+  "test": {
+   "entities_hidden": 0.731549815498155,
+   "messages_leaking": 0.3369434416365824,
+   "leaking_ci95": [
+    0.30324909747292417,
+    0.36823104693140796
+   ],
+   "ordinary_text_hidden": 0.3322649160069511,
+   "harmless_messages_touched": [
+    99,
+    169
+   ],
+   "per_type": {
+    "AADHAAR": [
+     75,
+     75
+    ],
+    "ACCOUNT": [
+     37,
+     37
+    ],
+    "ADDRESS": [
+     4,
+     158
+    ],
+    "CARD": [
+     46,
+     46
+    ],
+    "DOB": [
+     32,
+     65
+    ],
+    "EMAIL": [
+     27,
+     27
+    ],
+    "IFSC": [
+     37,
+     37
+    ],
+    "NAME": [
+     256,
+     360
+    ],
+    "PAN": [
+     118,
+     118
+    ],
+    "PHONE": [
+     130,
+     130
+    ],
+    "UPI": [
+     31,
+     31
+    ]
+   },
+   "ms_p50": 7.363537999935943,
+   "ms_p95": 10.70863500001451
+  },
+  "hard": {
+   "entities_hidden": 0.7659574468085106,
+   "messages_leaking": 0.29729729729729726,
+   "leaking_ci95": [
+    0.16216216216216217,
+    0.45945945945945943
+   ],
+   "ordinary_text_hidden": 0.3592283628779979,
+   "harmless_messages_touched": [
+    19,
+    23
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     2,
+     2
+    ],
+    "ADDRESS": [
+     2,
+     7
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     1,
+     2
+    ],
+    "EMAIL": [
+     2,
+     2
+    ],
+    "IFSC": [
+     1,
+     1
+    ],
+    "NAME": [
+     19,
+     23
+    ],
+    "PAN": [
+     1,
+     1
+    ],
+    "PHONE": [
+     5,
+     6
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 10.367152000071655,
+   "ms_p95": 12.283340999942993
+  },
+  "final": {
+   "entities_hidden": 0.7105263157894737,
+   "messages_leaking": 0.3125,
+   "leaking_ci95": [
+    0.15625,
+    0.46875
+   ],
+   "ordinary_text_hidden": 0.33260393873085337,
+   "harmless_messages_touched": [
+    16,
+    20
+   ],
+   "per_type": {
+    "AADHAAR": [
+     0,
+     1
+    ],
+    "ACCOUNT": [
+     1,
+     1
+    ],
+    "ADDRESS": [
+     2,
+     6
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     0,
+     2
+    ],
+    "EMAIL": [
+     1,
+     1
+    ],
+    "NAME": [
+     15,
+     19
+    ],
+    "PAN": [
+     2,
+     2
+    ],
+    "PHONE": [
+     4,
+     4
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 8.506953000050999,
+   "ms_p95": 11.009774000058314
+  }
+ },
+ "our_rules_only": {
+  "test": {
+   "entities_hidden": 0.522140221402214,
+   "messages_leaking": 0.6233453670276775,
+   "leaking_ci95": [
+    0.5896510228640193,
+    0.6546329723225031
+   ],
+   "ordinary_text_hidden": 0.0,
+   "harmless_messages_touched": [
+    0,
+    169
+   ],
+   "per_type": {
+    "AADHAAR": [
+     75,
+     75
+    ],
+    "ACCOUNT": [
+     37,
+     37
+    ],
+    "ADDRESS": [
+     0,
+     158
+    ],
+    "CARD": [
+     46,
+     46
+    ],
+    "DOB": [
+     65,
+     65
+    ],
+    "EMAIL": [
+     27,
+     27
+    ],
+    "IFSC": [
+     37,
+     37
+    ],
+    "NAME": [
+     0,
+     360
+    ],
+    "PAN": [
+     118,
+     118
+    ],
+    "PHONE": [
+     130,
+     130
+    ],
+    "UPI": [
+     31,
+     31
+    ]
+   },
+   "ms_p50": 0.023792999968463846,
+   "ms_p95": 0.04837000005863956
+  },
+  "hard": {
+   "entities_hidden": 0.3617021276595745,
+   "messages_leaking": 0.6756756756756757,
+   "leaking_ci95": [
+    0.5135135135135135,
+    0.8108108108108107
+   ],
+   "ordinary_text_hidden": 0.0,
+   "harmless_messages_touched": [
+    0,
+    23
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     2,
+     2
+    ],
+    "ADDRESS": [
+     0,
+     7
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     2,
+     2
+    ],
+    "IFSC": [
+     1,
+     1
+    ],
+    "NAME": [
+     0,
+     23
+    ],
+    "PAN": [
+     1,
+     1
+    ],
+    "PHONE": [
+     6,
+     6
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 0.02326100002392195,
+   "ms_p95": 0.05258999999568914
+  },
+  "final": {
+   "entities_hidden": 0.34210526315789475,
+   "messages_leaking": 0.71875,
+   "leaking_ci95": [
+    0.5625,
+    0.875
+   ],
+   "ordinary_text_hidden": 0.0,
+   "harmless_messages_touched": [
+    0,
+    20
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     1,
+     1
+    ],
+    "ADDRESS": [
+     0,
+     6
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     1,
+     1
+    ],
+    "NAME": [
+     0,
+     19
+    ],
+    "PAN": [
+     2,
+     2
+    ],
+    "PHONE": [
+     4,
+     4
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 0.021423000021059124,
+   "ms_p95": 0.05181999995329534
+  }
+ },
+ "our_rules+spacy_lg": {
+  "test": {
+   "entities_hidden": 0.7619926199261993,
+   "messages_leaking": 0.31046931407942235,
+   "leaking_ci95": [
+    0.27797833935018046,
+    0.34055354993983156
+   ],
+   "ordinary_text_hidden": 0.3168565360108129,
+   "harmless_messages_touched": [
+    99,
+    169
+   ],
+   "per_type": {
+    "AADHAAR": [
+     75,
+     75
+    ],
+    "ACCOUNT": [
+     37,
+     37
+    ],
+    "ADDRESS": [
+     4,
+     158
+    ],
+    "CARD": [
+     46,
+     46
+    ],
+    "DOB": [
+     65,
+     65
+    ],
+    "EMAIL": [
+     27,
+     27
+    ],
+    "IFSC": [
+     37,
+     37
+    ],
+    "NAME": [
+     256,
+     360
+    ],
+    "PAN": [
+     118,
+     118
+    ],
+    "PHONE": [
+     130,
+     130
+    ],
+    "UPI": [
+     31,
+     31
+    ]
+   },
+   "ms_p50": 8.330456999942726,
+   "ms_p95": 10.35006600000088
+  },
+  "hard": {
+   "entities_hidden": 0.8085106382978723,
+   "messages_leaking": 0.2432432432432432,
+   "leaking_ci95": [
+    0.10810810810810811,
+    0.3783783783783784
+   ],
+   "ordinary_text_hidden": 0.3420229405630866,
+   "harmless_messages_touched": [
+    18,
+    23
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     2,
+     2
+    ],
+    "ADDRESS": [
+     2,
+     7
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     2,
+     2
+    ],
+    "IFSC": [
+     1,
+     1
+    ],
+    "NAME": [
+     19,
+     23
+    ],
+    "PAN": [
+     1,
+     1
+    ],
+    "PHONE": [
+     6,
+     6
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 6.501401000036822,
+   "ms_p95": 8.661274000019148
+  },
+  "final": {
+   "entities_hidden": 0.7894736842105263,
+   "messages_leaking": 0.21875,
+   "leaking_ci95": [
+    0.09375,
+    0.375
+   ],
+   "ordinary_text_hidden": 0.325309992706054,
+   "harmless_messages_touched": [
+    16,
+    20
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     1,
+     1
+    ],
+    "ADDRESS": [
+     2,
+     6
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     1,
+     1
+    ],
+    "NAME": [
+     15,
+     19
+    ],
+    "PAN": [
+     2,
+     2
+    ],
+    "PHONE": [
+     4,
+     4
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 6.272328000022753,
+   "ms_p95": 8.670375999940916
+  }
+ },
+ "parda": {
+  "test": {
+   "entities_hidden": 0.955719557195572,
+   "messages_leaking": 0.0577617328519856,
+   "leaking_ci95": [
+    0.04332129963898912,
+    0.07340553549939832
+   ],
+   "ordinary_text_hidden": 0.05055029928557637,
+   "harmless_messages_touched": [
+    10,
+    169
+   ],
+   "per_type": {
+    "AADHAAR": [
+     75,
+     75
+    ],
+    "ACCOUNT": [
+     37,
+     37
+    ],
+    "ADDRESS": [
+     132,
+     158
+    ],
+    "CARD": [
+     46,
+     46
+    ],
+    "DOB": [
+     65,
+     65
+    ],
+    "EMAIL": [
+     27,
+     27
+    ],
+    "IFSC": [
+     37,
+     37
+    ],
+    "NAME": [
+     338,
+     360
+    ],
+    "PAN": [
+     118,
+     118
+    ],
+    "PHONE": [
+     130,
+     130
+    ],
+    "UPI": [
+     31,
+     31
+    ]
+   },
+   "ms_p50": 0.39671199999702367,
+   "ms_p95": 0.8250120000639072
+  },
+  "hard": {
+   "entities_hidden": 0.9148936170212766,
+   "messages_leaking": 0.10810810810810811,
+   "leaking_ci95": [
+    0.027027027027026973,
+    0.21621621621621623
+   ],
+   "ordinary_text_hidden": 0.06047966631908238,
+   "harmless_messages_touched": [
+    7,
+    23
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     2,
+     2
+    ],
+    "ADDRESS": [
+     6,
+     7
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     2,
+     2
+    ],
+    "IFSC": [
+     1,
+     1
+    ],
+    "NAME": [
+     20,
+     23
+    ],
+    "PAN": [
+     1,
+     1
+    ],
+    "PHONE": [
+     6,
+     6
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 0.7714870000654628,
+   "ms_p95": 1.4139630000045145
+  },
+  "final": {
+   "entities_hidden": 0.9736842105263158,
+   "messages_leaking": 0.03125,
+   "leaking_ci95": [
+    0.0,
+    0.09375
+   ],
+   "ordinary_text_hidden": 0.11159737417943107,
+   "harmless_messages_touched": [
+    9,
+    20
+   ],
+   "per_type": {
+    "AADHAAR": [
+     1,
+     1
+    ],
+    "ACCOUNT": [
+     1,
+     1
+    ],
+    "ADDRESS": [
+     6,
+     6
+    ],
+    "CARD": [
+     1,
+     1
+    ],
+    "DOB": [
+     2,
+     2
+    ],
+    "EMAIL": [
+     1,
+     1
+    ],
+    "NAME": [
+     18,
+     19
+    ],
+    "PAN": [
+     2,
+     2
+    ],
+    "PHONE": [
+     4,
+     4
+    ],
+    "UPI": [
+     1,
+     1
+    ]
+   },
+   "ms_p50": 0.614995000091767,
+   "ms_p95": 1.0938200000509823
+  }
+ }
+}

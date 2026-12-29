@@ -1,0 +1,500 @@
+{"text": "mera naam Rahul Reddy hai aur mera number +91-8493909266 hai", "spans": [[10, 21, "NAME"], [42, 56, "PHONE"]]}
+{"text": "Hello, I am Kalpana. My registered mobile is 6057566828", "spans": [[12, 19, "NAME"], [45, 55, "PHONE"]]}
+{"text": "main seema agarwal bol raha hoon bada masjid ke peeche, Laxmi Nagar, Gwalior se", "spans": [[5, 18, "NAME"], [33, 76, "ADDRESS"]]}
+{"text": "Jignesh ne kal call kiya tha branch se", "spans": [[0, 7, "NAME"]]}
+{"text": "rizwan menon ka loan reject ho gaya, reason batao", "spans": [[0, 12, "NAME"]]}
+{"text": "mere bhai ALI ka account band ho gaya hai", "spans": [[10, 13, "NAME"]]}
+{"text": "Hardik Kulkarni ji se baat karni hai loan ke liye", "spans": [[0, 15, "NAME"]]}
+{"text": "sir debashish bajaj here, statement bhejo srinivas_chauhan@outlook.com pe", "spans": [[4, 19, "NAME"], [42, 70, "EMAIL"]]}
+{"text": "mera address hai makaan no 856, ration dukaan ke saamne, indore", "spans": [[17, 63, "ADDRESS"]]}
+{"text": "naya pata makaan no 852, bus stand ke saamne, Gwalior update kar do", "spans": [[10, 53, "ADDRESS"]]}
+{"text": "please deliver card to Sector 12, Noida", "spans": [[23, 39, "ADDRESS"]]}
+{"text": "ghar shift ho gaya hai, ab shiv mandir ke paas, gali no 4, Gorakhpur me rehta hu", "spans": [[27, 68, "ADDRESS"]]}
+{"text": "mera aadhaar 3824 3306 0057 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "aadhaar number 430111000544 aur pan fzfpv0690d link karna hai", "spans": [[15, 27, "AADHAAR"], [36, 46, "PAN"]]}
+{"text": "PAN card number BAMPY1457A hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "account 94692731510 me paisa nahi aaya", "spans": [[8, 19, "ACCOUNT"]]}
+{"text": "a/c no 889678525449 ifsc PUNB0082040 pe neft kiya tha", "spans": [[7, 19, "ACCOUNT"], [25, 36, "IFSC"]]}
+{"text": "upi arjun.pillai@oksbi se payment fail ho gaya", "spans": [[4, 22, "UPI"]]}
+{"text": "karthikyadav99@ybl pe refund bhej do", "spans": [[0, 18, "UPI"]]}
+{"text": "credit card 6064802066218131 kho gaya hai", "spans": [[12, 28, "CARD"]]}
+{"text": "card number 4023-1308-7748-6332 pe galat charge laga hai", "spans": [[12, 31, "CARD"]]}
+{"text": "call me on 9680990689 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "mera +91 6750819545 number band hai, naya 661-143-0706 hai", "spans": [[5, 19, "PHONE"], [42, 54, "PHONE"]]}
+{"text": "date of birth 16 april 1962 hai", "spans": [[14, 27, "DOB"]]}
+{"text": "DOB: 21 july 1968, naam: SANJAY ROY", "spans": [[5, 17, "DOB"], [25, 35, "NAME"]]}
+{"text": "ANKIT aur faizan ka joint account hai", "spans": [[0, 5, "NAME"], [10, 16, "NAME"]]}
+{"text": "nominee ka naam Naseem Siddiqui hai", "spans": [[16, 31, "NAME"]]}
+{"text": "agent Balwinder ne galat jaankari di", "spans": [[6, 15, "NAME"]]}
+{"text": "SHEETAL JOSHI madam ne bola tha 2 din me ho jayega", "spans": [[0, 13, "NAME"]]}
+{"text": "Dear team, this is Lalita Mukherjee from house no 600, Gandhi Nagar, Kolkata 294691", "spans": [[19, 35, "NAME"], [41, 83, "ADDRESS"]]}
+{"text": "Arun se poocho usko pata hai", "spans": [[0, 4, "NAME"]]}
+{"text": "guarantor Harish, phone 6246357284", "spans": [[10, 16, "NAME"], [24, 34, "PHONE"]]}
+{"text": "mujhe asha hai ki paisa wapas milega", "spans": []}
+{"text": "pooja ke liye loan chahiye tha", "spans": []}
+{"text": "aaj suraj bahut tez hai, branch kab khulegi", "spans": []}
+{"text": "jyoti jal rahi thi tab light gayi", "spans": []}
+{"text": "EMI 67798 rupaye do baar kat gaya", "spans": []}
+{"text": "transaction id 770962680746 fail dikha raha hai", "spans": []}
+{"text": "order number 893660578721 ka refund kab aayega", "spans": []}
+{"text": "HDFC Bank ka app nahi chal raha", "spans": []}
+{"text": "Bajaj Finance se call aa raha hai baar baar", "spans": []}
+{"text": "mera loan 13267 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "interest rate kitna hai personal loan ka", "spans": []}
+{"text": "OTP 792096 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "branch ka time kya hai saturday ko", "spans": []}
+{"text": "payment 01/08/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "Tata Motors ki gaadi ke liye loan milega kya", "spans": []}
+{"text": "paisa kat gaya lekin recharge nahi hua", "spans": []}
+{"text": "Please close my loan account and send NOC", "spans": []}
+{"text": "Amazon pe order kiya tha, cashback nahi mila", "spans": []}
+{"text": "kiran dikhi thi umeed ki, par loan reject ho gaya", "spans": []}
+{"text": "customer care koi phone nahi uthata", "spans": []}
+{"text": "State Bank ka ATM kharab hai", "spans": []}
+{"text": "ye charge 66016 kis baat ka hai", "spans": []}
+{"text": "Kya Priority account me minimum balance chahiye", "spans": []}
+{"text": "Jaldi solve karo warna complaint karunga", "spans": []}
+{"text": "Sir mera net banking lock ho gaya", "spans": []}
+{"text": "mera naam Arvind Yadav hai aur mera number +91 8264202767 hai", "spans": [[10, 22, "NAME"], [43, 57, "PHONE"]]}
+{"text": "Hello, I am TARUN GILL. My registered mobile is 6508697347", "spans": [[12, 22, "NAME"], [48, 58, "PHONE"]]}
+{"text": "main Joseph bol raha hoon flat 79, Boring Road, Surat - 459918 se", "spans": [[5, 11, "NAME"], [26, 62, "ADDRESS"]]}
+{"text": "rani ne kal call kiya tha branch se", "spans": [[0, 4, "NAME"]]}
+{"text": "rakesh mehta ka loan reject ho gaya, reason batao", "spans": [[0, 12, "NAME"]]}
+{"text": "mere bhai hardik ka account band ho gaya hai", "spans": [[10, 16, "NAME"]]}
+{"text": "sourav ji se baat karni hai loan ke liye", "spans": [[0, 6, "NAME"]]}
+{"text": "sir Rekha here, statement bhejo aartitiwari@outlook.com pe", "spans": [[4, 9, "NAME"], [32, 55, "EMAIL"]]}
+{"text": "mera address hai h.no. 80, street 11, salt lake, ludhiana", "spans": [[17, 57, "ADDRESS"]]}
+{"text": "naya pata flat 473, vikas puri, ranchi - 396298 update kar do", "spans": [[10, 47, "ADDRESS"]]}
+{"text": "please deliver card to house no 910, salt lake, patna 304338", "spans": [[23, 60, "ADDRESS"]]}
+{"text": "ghar shift ho gaya hai, ab bus stand ke peeche, Kidwai Nagar, Meerut me rehta hu", "spans": [[27, 68, "ADDRESS"]]}
+{"text": "mera aadhaar 7498 9564 8916 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "aadhaar number 6672 4577 1253 aur pan EADPM2516A link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "PAN card number hvnpv4725f hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "account 82354265415 me paisa nahi aaya", "spans": [[8, 19, "ACCOUNT"]]}
+{"text": "a/c no 439055902216 ifsc PUNB0425891 pe neft kiya tha", "spans": [[7, 19, "ACCOUNT"], [25, 36, "IFSC"]]}
+{"text": "upi fatima_gupta77@okhdfcbank se payment fail ho gaya", "spans": [[4, 29, "UPI"]]}
+{"text": "rakesh76@oksbi pe refund bhej do", "spans": [[0, 14, "UPI"]]}
+{"text": "credit card 5168 7017 9218 2164 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "card number 5104 1532 0261 5705 pe galat charge laga hai", "spans": [[12, 31, "CARD"]]}
+{"text": "call me on 7172802880 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "mera 7808583257 number band hai, naya 07813173093 hai", "spans": [[5, 15, "PHONE"], [38, 49, "PHONE"]]}
+{"text": "date of birth 7-3-1979 hai", "spans": [[14, 22, "DOB"]]}
+{"text": "DOB: 16/05/1973, naam: vandana", "spans": [[5, 15, "DOB"], [23, 30, "NAME"]]}
+{"text": "archana aur Zoya ka joint account hai", "spans": [[0, 7, "NAME"], [12, 16, "NAME"]]}
+{"text": "nominee ka naam Naresh hai", "spans": [[16, 22, "NAME"]]}
+{"text": "agent John Rathore ne galat jaankari di", "spans": [[6, 18, "NAME"]]}
+{"text": "Neha madam ne bola tha 2 din me ho jayega", "spans": [[0, 4, "NAME"]]}
+{"text": "Dear team, this is Rohit from ration dukaan ke peeche, civil lines, kolkata", "spans": [[19, 24, "NAME"], [30, 75, "ADDRESS"]]}
+{"text": "Dheeraj Pawar se poocho usko pata hai", "spans": [[0, 13, "NAME"]]}
+{"text": "guarantor Swati, phone 06660741403", "spans": [[10, 15, "NAME"], [23, 34, "PHONE"]]}
+{"text": "mujhe asha hai ki paisa wapas milega", "spans": []}
+{"text": "pooja ke liye loan chahiye tha", "spans": []}
+{"text": "aaj suraj bahut tez hai, branch kab khulegi", "spans": []}
+{"text": "jyoti jal rahi thi tab light gayi", "spans": []}
+{"text": "EMI 90971 rupaye do baar kat gaya", "spans": []}
+{"text": "transaction id 977379541259 fail dikha raha hai", "spans": []}
+{"text": "order number 841003505845 ka refund kab aayega", "spans": []}
+{"text": "HDFC Bank ka app nahi chal raha", "spans": []}
+{"text": "Bajaj Finance se call aa raha hai baar baar", "spans": []}
+{"text": "mera loan 27918 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "interest rate kitna hai personal loan ka", "spans": []}
+{"text": "OTP 417732 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "branch ka time kya hai saturday ko", "spans": []}
+{"text": "payment 19/10/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "Tata Motors ki gaadi ke liye loan milega kya", "spans": []}
+{"text": "paisa kat gaya lekin recharge nahi hua", "spans": []}
+{"text": "Please close my loan account and send NOC", "spans": []}
+{"text": "Amazon pe order kiya tha, cashback nahi mila", "spans": []}
+{"text": "kiran dikhi thi umeed ki, par loan reject ho gaya", "spans": []}
+{"text": "customer care koi phone nahi uthata", "spans": []}
+{"text": "State Bank ka ATM kharab hai", "spans": []}
+{"text": "ye charge 87347 kis baat ka hai", "spans": []}
+{"text": "Kya Priority account me minimum balance chahiye", "spans": []}
+{"text": "Jaldi solve karo warna complaint karunga", "spans": []}
+{"text": "Sir mera net banking lock ho gaya", "spans": []}
+{"text": "account 361766764333088 me paisa nahi aaya", "spans": [[8, 23, "ACCOUNT"]]}
+{"text": "mere bhai kalpana ka account band ho gaya hai", "spans": [[10, 17, "NAME"]]}
+{"text": "agent ali kulkarni ne galat jaankari di", "spans": [[6, 18, "NAME"]]}
+{"text": "EMI 36755 rupaye do baar kat gaya", "spans": []}
+{"text": "Hello, I am Amit Pandey. My registered mobile is 7538092418", "spans": [[12, 23, "NAME"], [49, 59, "PHONE"]]}
+{"text": "mera address hai village shastri nagar, dist nagpur", "spans": [[17, 51, "ADDRESS"]]}
+{"text": "mera loan 47733 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "upi bharti_dubey@ybl se payment fail ho gaya", "spans": [[4, 20, "UPI"]]}
+{"text": "order number 632290095240039 ka refund kab aayega", "spans": []}
+{"text": "PAN card number ncmpb9133j hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "mera naam Harpreet Kulkarni hai aur mera number 7088866226 hai", "spans": [[10, 27, "NAME"], [48, 58, "PHONE"]]}
+{"text": "Dear team, this is naseem sandhu from Ashok Vihar, Ranchi", "spans": [[19, 32, "NAME"], [38, 57, "ADDRESS"]]}
+{"text": "mera address hai h.no. 150, street 1, rajendra nagar, kanpur", "spans": [[17, 60, "ADDRESS"]]}
+{"text": "a/c no 873664350690640 ifsc UTIB0794437 pe neft kiya tha", "spans": [[7, 22, "ACCOUNT"], [28, 39, "IFSC"]]}
+{"text": "Dear team, this is ASIF GHOSH from near bada masjid, boring road, meerut", "spans": [[19, 29, "NAME"], [35, 72, "ADDRESS"]]}
+{"text": "date of birth 24 july 1983 hai", "spans": [[14, 26, "DOB"]]}
+{"text": "date of birth 26-3-1981 hai", "spans": [[14, 23, "DOB"]]}
+{"text": "credit card 6045-0690-3711-0557 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "card number 6062518976937196 pe galat charge laga hai", "spans": [[12, 28, "CARD"]]}
+{"text": "mera 6472005679 number band hai, naya 993-395-2546 hai", "spans": [[5, 15, "PHONE"], [38, 50, "PHONE"]]}
+{"text": "Dear team, this is Aarti Mehta from railway station ke paas, gali no 12, Kanpur", "spans": [[19, 30, "NAME"], [36, 79, "ADDRESS"]]}
+{"text": "PAN card number GUQPG6493J hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "mera naam Harpreet hai aur mera number 7392790233 hai", "spans": [[10, 18, "NAME"], [39, 49, "PHONE"]]}
+{"text": "mere bhai senthil ka account band ho gaya hai", "spans": [[10, 17, "NAME"]]}
+{"text": "ghar shift ho gaya hai, ab flat 405, Boring Road, Delhi - 487050 me rehta hu", "spans": [[27, 64, "ADDRESS"]]}
+{"text": "credit card 4957-6117-2271-4275 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "jignesh ka loan reject ho gaya, reason batao", "spans": [[0, 7, "NAME"]]}
+{"text": "Hello, I am vandana. My registered mobile is 9229473057", "spans": [[12, 19, "NAME"], [45, 55, "PHONE"]]}
+{"text": "naya pata sbi bank ke paas, gali no 20, nagpur update kar do", "spans": [[10, 46, "ADDRESS"]]}
+{"text": "PAN card number aldpk1518k hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "mera address hai village rajendra nagar, dist meerut", "spans": [[17, 52, "ADDRESS"]]}
+{"text": "naya pata makaan no 76, bada masjid ke saamne, Mumbai update kar do", "spans": [[10, 53, "ADDRESS"]]}
+{"text": "mera 9441210125 number band hai, naya 8982139351 hai", "spans": [[5, 15, "PHONE"], [38, 48, "PHONE"]]}
+{"text": "agent dheeraj roy ne galat jaankari di", "spans": [[6, 17, "NAME"]]}
+{"text": "call me on 9785281026 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "nominee ka naam Neha hai", "spans": [[16, 20, "NAME"]]}
+{"text": "sir Harish Sandhu here, statement bhejo manoj18@yahoo.co.in pe", "spans": [[4, 17, "NAME"], [40, 59, "EMAIL"]]}
+{"text": "EMI 30517 rupaye do baar kat gaya", "spans": []}
+{"text": "Salman Sharma ne kal call kiya tha branch se", "spans": [[0, 13, "NAME"]]}
+{"text": "a/c no 656302222621 ifsc KKBK0467016 pe neft kiya tha", "spans": [[7, 19, "ACCOUNT"], [25, 36, "IFSC"]]}
+{"text": "mera naam lokesh hai aur mera number 63652 24449 hai", "spans": [[10, 16, "NAME"], [37, 48, "PHONE"]]}
+{"text": "transaction id 649786958190 fail dikha raha hai", "spans": []}
+{"text": "a/c no 718878423513362 ifsc UTIB0386214 pe neft kiya tha", "spans": [[7, 22, "ACCOUNT"], [28, 39, "IFSC"]]}
+{"text": "Dear team, this is rajeev from H.No. 696, Street 6, Model Town, Meerut", "spans": [[19, 25, "NAME"], [31, 70, "ADDRESS"]]}
+{"text": "kalpana aur Arjun ka joint account hai", "spans": [[0, 7, "NAME"], [12, 17, "NAME"]]}
+{"text": "mera aadhaar 5848-4942-0961 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "rahul ne kal call kiya tha branch se", "spans": [[0, 5, "NAME"]]}
+{"text": "card number 5107527035474843 pe galat charge laga hai", "spans": [[12, 28, "CARD"]]}
+{"text": "card number 4632-6726-4120-6184 pe galat charge laga hai", "spans": [[12, 31, "CARD"]]}
+{"text": "naya pata 32, Model Town, Gorakhpur update kar do", "spans": [[10, 35, "ADDRESS"]]}
+{"text": "payment 05/01/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "sunil_dhillon@paytm pe refund bhej do", "spans": [[0, 19, "UPI"]]}
+{"text": "ghar shift ho gaya hai, ab village Model Town, dist Kanpur me rehta hu", "spans": [[27, 58, "ADDRESS"]]}
+{"text": "OTP 219334 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "call me on 63293 15723 after 5 pm", "spans": [[11, 22, "PHONE"]]}
+{"text": "DOB: 18/05/1997, naam: bablu ghosh", "spans": [[5, 15, "DOB"], [23, 34, "NAME"]]}
+{"text": "ye charge 8554 kis baat ka hai", "spans": []}
+{"text": "Dear team, this is SATISH from bada masjid ke peeche, Salt Lake, Ludhiana", "spans": [[19, 25, "NAME"], [31, 73, "ADDRESS"]]}
+{"text": "deepak nair ji se baat karni hai loan ke liye", "spans": [[0, 11, "NAME"]]}
+{"text": "payment 07/05/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "Karthik ne kal call kiya tha branch se", "spans": [[0, 7, "NAME"]]}
+{"text": "aadhaar number 5100-1616-9961 aur pan SAZPA2133B link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "upi nilesh29@oksbi se payment fail ho gaya", "spans": [[4, 18, "UPI"]]}
+{"text": "ye charge 61386 kis baat ka hai", "spans": []}
+{"text": "Hello, I am Ramesh. My registered mobile is 813-412-3164", "spans": [[12, 18, "NAME"], [44, 56, "PHONE"]]}
+{"text": "sir pallavi here, statement bhejo shabana_shah@rediffmail.com pe", "spans": [[4, 11, "NAME"], [34, 61, "EMAIL"]]}
+{"text": "kiran aur Mohit Chauhan ka joint account hai", "spans": [[0, 5, "NAME"], [10, 23, "NAME"]]}
+{"text": "account 980864174463231 me paisa nahi aaya", "spans": [[8, 23, "ACCOUNT"]]}
+{"text": "Hello, I am swati pandey. My registered mobile is 9902003048", "spans": [[12, 24, "NAME"], [50, 60, "PHONE"]]}
+{"text": "please deliver card to vikas puri, varanasi", "spans": [[23, 43, "ADDRESS"]]}
+{"text": "account 140337877004 me paisa nahi aaya", "spans": [[8, 20, "ACCOUNT"]]}
+{"text": "nominee ka naam Hardik hai", "spans": [[16, 22, "NAME"]]}
+{"text": "aadhaar number 8177-8282-4920 aur pan TDSPD0509K link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "Asha aur nitin patel ka joint account hai", "spans": [[0, 4, "NAME"], [9, 20, "NAME"]]}
+{"text": "call me on 08039035007 after 5 pm", "spans": [[11, 22, "PHONE"]]}
+{"text": "ye charge 13839 kis baat ka hai", "spans": []}
+{"text": "a/c no 57473580909916 ifsc PUNB0697946 pe neft kiya tha", "spans": [[7, 21, "ACCOUNT"], [27, 38, "IFSC"]]}
+{"text": "mera naam Kavita Joshi hai aur mera number +91-8331854501 hai", "spans": [[10, 22, "NAME"], [43, 57, "PHONE"]]}
+{"text": "credit card 4244 7888 4495 8981 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "agent Ayesha Yadav ne galat jaankari di", "spans": [[6, 18, "NAME"]]}
+{"text": "transaction id 794708785639102 fail dikha raha hai", "spans": []}
+{"text": "a/c no 10646368496640 ifsc ICIC0240303 pe neft kiya tha", "spans": [[7, 21, "ACCOUNT"], [27, 38, "IFSC"]]}
+{"text": "ghar shift ho gaya hai, ab H.No. 804, Street 9, Ashok Vihar, Patna me rehta hu", "spans": [[27, 66, "ADDRESS"]]}
+{"text": "Hello, I am Nikhil Iyer. My registered mobile is 9424360665", "spans": [[12, 23, "NAME"], [49, 59, "PHONE"]]}
+{"text": "aadhaar number 928767493672 aur pan WRWPK3760E link karna hai", "spans": [[15, 27, "AADHAAR"], [36, 46, "PAN"]]}
+{"text": "credit card 5139-6011-2254-8330 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "SANJAY SIDDIQUI ka loan reject ho gaya, reason batao", "spans": [[0, 15, "NAME"]]}
+{"text": "EMI 36991 rupaye do baar kat gaya", "spans": []}
+{"text": "naya pata Andheri East, Gwalior update kar do", "spans": [[10, 31, "ADDRESS"]]}
+{"text": "PAN card number VLSPR4724F hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "main Karan bol raha hoon near railway station, Boring Road, Gorakhpur se", "spans": [[5, 10, "NAME"], [25, 69, "ADDRESS"]]}
+{"text": "call me on 742-499-3910 after 5 pm", "spans": [[11, 23, "PHONE"]]}
+{"text": "mera naam kalpana kumar hai aur mera number 8262994652 hai", "spans": [[10, 23, "NAME"], [44, 54, "PHONE"]]}
+{"text": "transaction id 173531401461 fail dikha raha hai", "spans": []}
+{"text": "pankaj ji se baat karni hai loan ke liye", "spans": [[0, 6, "NAME"]]}
+{"text": "OTP 815335 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "Faizan se poocho usko pata hai", "spans": [[0, 6, "NAME"]]}
+{"text": "Sourav Dhillon madam ne bola tha 2 din me ho jayega", "spans": [[0, 14, "NAME"]]}
+{"text": "Hello, I am Jignesh More. My registered mobile is 733-664-2406", "spans": [[12, 24, "NAME"], [50, 62, "PHONE"]]}
+{"text": "mera address hai flat 340, Ashok Vihar, Chennai - 665734", "spans": [[17, 56, "ADDRESS"]]}
+{"text": "Naseem Iyer aur Rukhsana ka joint account hai", "spans": [[0, 11, "NAME"], [16, 24, "NAME"]]}
+{"text": "mere bhai Harish Khan ka account band ho gaya hai", "spans": [[10, 21, "NAME"]]}
+{"text": "ghar shift ho gaya hai, ab petrol pump ke paas, gali no 12, surat me rehta hu", "spans": [[27, 65, "ADDRESS"]]}
+{"text": "mera loan 25117 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "aadhaar number 5100 6168 7258 aur pan EAAPR6922J link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "naya pata house no 115, model town, patna 231509 update kar do", "spans": [[10, 48, "ADDRESS"]]}
+{"text": "account 68825084328 me paisa nahi aaya", "spans": [[8, 19, "ACCOUNT"]]}
+{"text": "account 408864780293150 me paisa nahi aaya", "spans": [[8, 23, "ACCOUNT"]]}
+{"text": "mukesh se poocho usko pata hai", "spans": [[0, 6, "NAME"]]}
+{"text": "DOB: 15-6-1994, naam: nitin", "spans": [[5, 14, "DOB"], [22, 27, "NAME"]]}
+{"text": "guarantor kajal, phone +91-9150403925", "spans": [[10, 15, "NAME"], [23, 37, "PHONE"]]}
+{"text": "naya pata house no 274, Gandhi Nagar, Kolkata 700283 update kar do", "spans": [[10, 52, "ADDRESS"]]}
+{"text": "account 19206514772903 me paisa nahi aaya", "spans": [[8, 22, "ACCOUNT"]]}
+{"text": "Anita aur Alok ka joint account hai", "spans": [[0, 5, "NAME"], [10, 14, "NAME"]]}
+{"text": "call me on 6443115878 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "mera address hai near shiv mandir, Rajendra Nagar, Raipur", "spans": [[17, 57, "ADDRESS"]]}
+{"text": "mera 7444206266 number band hai, naya 8654570464 hai", "spans": [[5, 15, "PHONE"], [38, 48, "PHONE"]]}
+{"text": "Thomas Devi ka loan reject ho gaya, reason batao", "spans": [[0, 11, "NAME"]]}
+{"text": "nominee ka naam Rinku hai", "spans": [[16, 21, "NAME"]]}
+{"text": "DOB: 27 dec 1990, naam: Geeta", "spans": [[5, 16, "DOB"], [24, 29, "NAME"]]}
+{"text": "Komal ka loan reject ho gaya, reason batao", "spans": [[0, 5, "NAME"]]}
+{"text": "aadhaar number 9347-1270-3447 aur pan ABUPM8467J link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "mera naam Salman hai aur mera number 740-056-0983 hai", "spans": [[10, 16, "NAME"], [37, 49, "PHONE"]]}
+{"text": "sir Senthil Gill here, statement bhejo jyoti_pawar49@outlook.com pe", "spans": [[4, 16, "NAME"], [39, 64, "EMAIL"]]}
+{"text": "naya pata makaan no 560, shiv mandir ke saamne, Nagpur update kar do", "spans": [[10, 54, "ADDRESS"]]}
+{"text": "card number 6086842124965871 pe galat charge laga hai", "spans": [[12, 28, "CARD"]]}
+{"text": "a/c no 81894419891960 ifsc SBIN0963537 pe neft kiya tha", "spans": [[7, 21, "ACCOUNT"], [27, 38, "IFSC"]]}
+{"text": "mera loan 31815 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "Manoj se poocho usko pata hai", "spans": [[0, 5, "NAME"]]}
+{"text": "ye charge 21126 kis baat ka hai", "spans": []}
+{"text": "payment 02/05/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "Geeta ji se baat karni hai loan ke liye", "spans": [[0, 5, "NAME"]]}
+{"text": "ankit46@oksbi pe refund bhej do", "spans": [[0, 13, "UPI"]]}
+{"text": "naya pata salt lake update kar do", "spans": [[10, 19, "ADDRESS"]]}
+{"text": "Chetan se poocho usko pata hai", "spans": [[0, 6, "NAME"]]}
+{"text": "manish nair ji se baat karni hai loan ke liye", "spans": [[0, 11, "NAME"]]}
+{"text": "order number 169299156879964 ka refund kab aayega", "spans": []}
+{"text": "mera naam PANKAJ hai aur mera number +91 6298676523 hai", "spans": [[10, 16, "NAME"], [37, 51, "PHONE"]]}
+{"text": "jaspreet devi aur Zoya Gill ka joint account hai", "spans": [[0, 13, "NAME"], [18, 27, "NAME"]]}
+{"text": "guarantor Bhavesh Jain, phone 659-012-9274", "spans": [[10, 22, "NAME"], [30, 42, "PHONE"]]}
+{"text": "vinay ji se baat karni hai loan ke liye", "spans": [[0, 5, "NAME"]]}
+{"text": "guarantor Bablu Desai, phone 7472364899", "spans": [[10, 21, "NAME"], [29, 39, "PHONE"]]}
+{"text": "call me on 06546475439 after 5 pm", "spans": [[11, 22, "PHONE"]]}
+{"text": "please deliver card to flat 456, Gandhi Nagar, Ranchi - 254769", "spans": [[23, 62, "ADDRESS"]]}
+{"text": "order number 100328058511 ka refund kab aayega", "spans": []}
+{"text": "Neha se poocho usko pata hai", "spans": [[0, 4, "NAME"]]}
+{"text": "upi jaspreet.thakur46@paytm se payment fail ho gaya", "spans": [[4, 27, "UPI"]]}
+{"text": "mera aadhaar 4674 2663 3189 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "guarantor vinay, phone +91 7723250508", "spans": [[10, 15, "NAME"], [23, 37, "PHONE"]]}
+{"text": "account 42047989726210 me paisa nahi aaya", "spans": [[8, 22, "ACCOUNT"]]}
+{"text": "aadhaar number 8715-2194-6425 aur pan SDTPR2528F link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "mere bhai karan kulkarni ka account band ho gaya hai", "spans": [[10, 24, "NAME"]]}
+{"text": "payment 03/05/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "guarantor mamta, phone 84044 97096", "spans": [[10, 15, "NAME"], [23, 34, "PHONE"]]}
+{"text": "mere bhai jaspreet ka account band ho gaya hai", "spans": [[10, 18, "NAME"]]}
+{"text": "transaction id 622267958 fail dikha raha hai", "spans": []}
+{"text": "Saraswati Singh ka loan reject ho gaya, reason batao", "spans": [[0, 15, "NAME"]]}
+{"text": "Dear team, this is arjun from Gwalior", "spans": [[19, 24, "NAME"], [30, 37, "ADDRESS"]]}
+{"text": "account 690483059483507 me paisa nahi aaya", "spans": [[8, 23, "ACCOUNT"]]}
+{"text": "asif.devi@okhdfcbank pe refund bhej do", "spans": [[0, 20, "UPI"]]}
+{"text": "aadhaar number 589374885393 aur pan FZLPV5565K link karna hai", "spans": [[15, 27, "AADHAAR"], [36, 46, "PAN"]]}
+{"text": "payment 28/10/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "aadhaar number 9873-7959-4588 aur pan MAQPR5043G link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "mera naam Sharmila Ansari hai aur mera number +91-7576978033 hai", "spans": [[10, 25, "NAME"], [46, 60, "PHONE"]]}
+{"text": "sir gaurav here, statement bhejo rani@yahoo.co.in pe", "spans": [[4, 10, "NAME"], [33, 49, "EMAIL"]]}
+{"text": "mera naam Arvind hai aur mera number 755-990-4939 hai", "spans": [[10, 16, "NAME"], [37, 49, "PHONE"]]}
+{"text": "account 36832243744365 me paisa nahi aaya", "spans": [[8, 22, "ACCOUNT"]]}
+{"text": "aadhaar number 8111 2566 7203 aur pan ERPPB6824D link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "Harish Patel ji se baat karni hai loan ke liye", "spans": [[0, 12, "NAME"]]}
+{"text": "upi arvind@oksbi se payment fail ho gaya", "spans": [[4, 16, "UPI"]]}
+{"text": "senthil patil ji se baat karni hai loan ke liye", "spans": [[0, 13, "NAME"]]}
+{"text": "guarantor senthil bajaj, phone 09365333849", "spans": [[10, 23, "NAME"], [31, 42, "PHONE"]]}
+{"text": "HARDIK se poocho usko pata hai", "spans": [[0, 6, "NAME"]]}
+{"text": "PAN card number EBHPK0967F hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "PAN card number lzqpy9885f hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "saurabh menon aur Pooja Mishra ka joint account hai", "spans": [[0, 13, "NAME"], [18, 30, "NAME"]]}
+{"text": "mera naam sunil pawar hai aur mera number 08281259344 hai", "spans": [[10, 21, "NAME"], [42, 53, "PHONE"]]}
+{"text": "OTP 591135 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "mera loan 24171 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "Hello, I am sunil. My registered mobile is +91-9157984142", "spans": [[12, 17, "NAME"], [43, 57, "PHONE"]]}
+{"text": "nominee ka naam rukhsana hai", "spans": [[16, 24, "NAME"]]}
+{"text": "balwindernaidu@okaxis pe refund bhej do", "spans": [[0, 21, "UPI"]]}
+{"text": "Hello, I am Komal. My registered mobile is +91-8275384098", "spans": [[12, 17, "NAME"], [43, 57, "PHONE"]]}
+{"text": "call me on 9664603149 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "johndutta@upi pe refund bhej do", "spans": [[0, 13, "UPI"]]}
+{"text": "mera 6269570841 number band hai, naya +91-8822021304 hai", "spans": [[5, 15, "PHONE"], [38, 52, "PHONE"]]}
+{"text": "main rani desai bol raha hoon H.No. 220, Street 14, Gandhi Nagar, Kanpur se", "spans": [[5, 15, "NAME"], [30, 72, "ADDRESS"]]}
+{"text": "naya pata rajendra nagar, agra update kar do", "spans": [[10, 30, "ADDRESS"]]}
+{"text": "mera 654-700-7127 number band hai, naya +91 9030170497 hai", "spans": [[5, 17, "PHONE"], [40, 54, "PHONE"]]}
+{"text": "account 73389913108 me paisa nahi aaya", "spans": [[8, 19, "ACCOUNT"]]}
+{"text": "payment 01/05/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "ye charge 64470 kis baat ka hai", "spans": []}
+{"text": "agent mohit ne galat jaankari di", "spans": [[6, 11, "NAME"]]}
+{"text": "mere bhai reema tiwari ka account band ho gaya hai", "spans": [[10, 22, "NAME"]]}
+{"text": "santosh.tiwari@okhdfcbank pe refund bhej do", "spans": [[0, 25, "UPI"]]}
+{"text": "mera naam Pramod hai aur mera number 7683235554 hai", "spans": [[10, 16, "NAME"], [37, 47, "PHONE"]]}
+{"text": "DOB: 16/08/1974, naam: Arif", "spans": [[5, 15, "DOB"], [23, 27, "NAME"]]}
+{"text": "Fatima Dhillon aur Rukhsana ka joint account hai", "spans": [[0, 14, "NAME"], [19, 27, "NAME"]]}
+{"text": "a/c no 178932558859 ifsc SBIN0522153 pe neft kiya tha", "spans": [[7, 19, "ACCOUNT"], [25, 36, "IFSC"]]}
+{"text": "mera naam Simran hai aur mera number 896-649-5854 hai", "spans": [[10, 16, "NAME"], [37, 49, "PHONE"]]}
+{"text": "nominee ka naam simran singh hai", "spans": [[16, 28, "NAME"]]}
+{"text": "sourav dutta ka loan reject ho gaya, reason batao", "spans": [[0, 12, "NAME"]]}
+{"text": "naveen jain madam ne bola tha 2 din me ho jayega", "spans": [[0, 11, "NAME"]]}
+{"text": "mere bhai MUKESH DUBEY ka account band ho gaya hai", "spans": [[10, 22, "NAME"]]}
+{"text": "main Moumita Shaikh bol raha hoon chennai se", "spans": [[5, 19, "NAME"], [34, 41, "ADDRESS"]]}
+{"text": "OTP 083791 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "date of birth 1 may 1983 hai", "spans": [[14, 24, "DOB"]]}
+{"text": "a/c no 121610074151 ifsc ICIC0758242 pe neft kiya tha", "spans": [[7, 19, "ACCOUNT"], [25, 36, "IFSC"]]}
+{"text": "priya@okaxis pe refund bhej do", "spans": [[0, 12, "UPI"]]}
+{"text": "account 167431148746773 me paisa nahi aaya", "spans": [[8, 23, "ACCOUNT"]]}
+{"text": "mere bhai Harish ka account band ho gaya hai", "spans": [[10, 16, "NAME"]]}
+{"text": "Asif aur Hemant Dhillon ka joint account hai", "spans": [[0, 4, "NAME"], [9, 23, "NAME"]]}
+{"text": "Mukesh Qureshi se poocho usko pata hai", "spans": [[0, 14, "NAME"]]}
+{"text": "naya pata h.no. 605, street 12, salt lake, kanpur update kar do", "spans": [[10, 49, "ADDRESS"]]}
+{"text": "date of birth 13 dec 1961 hai", "spans": [[14, 25, "DOB"]]}
+{"text": "PAN card number HKBPB6228B hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "mera loan 98359 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "guarantor Hemant Sen, phone +91 6624527548", "spans": [[10, 20, "NAME"], [28, 42, "PHONE"]]}
+{"text": "Arjun ji se baat karni hai loan ke liye", "spans": [[0, 5, "NAME"]]}
+{"text": "EMI 99001 rupaye do baar kat gaya", "spans": []}
+{"text": "mere bhai sneha jain ka account band ho gaya hai", "spans": [[10, 20, "NAME"]]}
+{"text": "shweta jain aur Tarun Jadhav ka joint account hai", "spans": [[0, 11, "NAME"], [16, 28, "NAME"]]}
+{"text": "ye charge 40719 kis baat ka hai", "spans": []}
+{"text": "a/c no 867961756178029 ifsc HDFC0898480 pe neft kiya tha", "spans": [[7, 22, "ACCOUNT"], [28, 39, "IFSC"]]}
+{"text": "naya pata kolkata update kar do", "spans": [[10, 17, "ADDRESS"]]}
+{"text": "Dear team, this is mamta from railway station ke peeche, andheri east, raipur", "spans": [[19, 24, "NAME"], [30, 77, "ADDRESS"]]}
+{"text": "OTP 897322 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "mera aadhaar 6485-5851-7564 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "upi manish_begum@oksbi se payment fail ho gaya", "spans": [[4, 22, "UPI"]]}
+{"text": "mera 07590513279 number band hai, naya 6678453460 hai", "spans": [[5, 16, "PHONE"], [39, 49, "PHONE"]]}
+{"text": "Vinay aur Sourav Sen ka joint account hai", "spans": [[0, 5, "NAME"], [10, 20, "NAME"]]}
+{"text": "Hello, I am Karan. My registered mobile is +91-8622932028", "spans": [[12, 17, "NAME"], [43, 57, "PHONE"]]}
+{"text": "Hemant Qureshi madam ne bola tha 2 din me ho jayega", "spans": [[0, 14, "NAME"]]}
+{"text": "mera +91 8250912139 number band hai, naya 867-019-7571 hai", "spans": [[5, 19, "PHONE"], [42, 54, "PHONE"]]}
+{"text": "guarantor Aarti, phone 722-241-4553", "spans": [[10, 15, "NAME"], [23, 35, "PHONE"]]}
+{"text": "a/c no 536409217916571 ifsc UTIB0348781 pe neft kiya tha", "spans": [[7, 22, "ACCOUNT"], [28, 39, "IFSC"]]}
+{"text": "main Kavita bol raha hoon house no 45, Kidwai Nagar, Mumbai 513356 se", "spans": [[5, 11, "NAME"], [26, 66, "ADDRESS"]]}
+{"text": "OTP 110739 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "ye charge 81451 kis baat ka hai", "spans": []}
+{"text": "Ravi Jain ka loan reject ho gaya, reason batao", "spans": [[0, 9, "NAME"]]}
+{"text": "mera loan 57513 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "OTP 072614 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "upi manojdas36@ybl se payment fail ho gaya", "spans": [[4, 18, "UPI"]]}
+{"text": "VINOD ji se baat karni hai loan ke liye", "spans": [[0, 5, "NAME"]]}
+{"text": "PAN card number JNAPR7063K hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "call me on +91-6883100731 after 5 pm", "spans": [[11, 25, "PHONE"]]}
+{"text": "mera 7643037097 number band hai, naya 98657 41941 hai", "spans": [[5, 15, "PHONE"], [38, 49, "PHONE"]]}
+{"text": "mera +91 7510386317 number band hai, naya 6895520285 hai", "spans": [[5, 19, "PHONE"], [42, 52, "PHONE"]]}
+{"text": "mere bhai mukesh khan ka account band ho gaya hai", "spans": [[10, 21, "NAME"]]}
+{"text": "shruti jadhav ka loan reject ho gaya, reason batao", "spans": [[0, 13, "NAME"]]}
+{"text": "gaurav aur geeta ka joint account hai", "spans": [[0, 6, "NAME"], [11, 16, "NAME"]]}
+{"text": "transaction id 179876240028 fail dikha raha hai", "spans": []}
+{"text": "ye charge 99403 kis baat ka hai", "spans": []}
+{"text": "sir sanjeev verma here, statement bhejo rani@outlook.com pe", "spans": [[4, 17, "NAME"], [40, 56, "EMAIL"]]}
+{"text": "DOB: 23/03/1956, naam: Harpreet", "spans": [[5, 15, "DOB"], [23, 31, "NAME"]]}
+{"text": "guarantor Dheeraj, phone 765-097-7875", "spans": [[10, 17, "NAME"], [25, 37, "PHONE"]]}
+{"text": "Sheetal Sharma aur Harish Yadav ka joint account hai", "spans": [[0, 14, "NAME"], [19, 31, "NAME"]]}
+{"text": "date of birth 25-8-1956 hai", "spans": [[14, 23, "DOB"]]}
+{"text": "Hello, I am geeta. My registered mobile is +91-7158516242", "spans": [[12, 17, "NAME"], [43, 57, "PHONE"]]}
+{"text": "pinky ne kal call kiya tha branch se", "spans": [[0, 5, "NAME"]]}
+{"text": "order number 280586438734 ka refund kab aayega", "spans": []}
+{"text": "Prakash Mukherjee ka loan reject ho gaya, reason batao", "spans": [[0, 17, "NAME"]]}
+{"text": "Sanjeev aur murugan kulkarni ka joint account hai", "spans": [[0, 7, "NAME"], [12, 28, "NAME"]]}
+{"text": "aadhaar number 7576 2304 3169 aur pan QAFPB1074C link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "mera +91-7844445107 number band hai, naya +91 9614731063 hai", "spans": [[5, 19, "PHONE"], [42, 56, "PHONE"]]}
+{"text": "Vivek Tiwari se poocho usko pata hai", "spans": [[0, 12, "NAME"]]}
+{"text": "transaction id 543203018675 fail dikha raha hai", "spans": []}
+{"text": "ye charge 92426 kis baat ka hai", "spans": []}
+{"text": "ghar shift ho gaya hai, ab makaan no 465, sbi bank ke saamne, raipur me rehta hu", "spans": [[27, 68, "ADDRESS"]]}
+{"text": "nominee ka naam karthik hai", "spans": [[16, 23, "NAME"]]}
+{"text": "harpreet ka loan reject ho gaya, reason batao", "spans": [[0, 8, "NAME"]]}
+{"text": "account 797279676774 me paisa nahi aaya", "spans": [[8, 20, "ACCOUNT"]]}
+{"text": "guarantor rajesh pandey, phone 7547301447", "spans": [[10, 23, "NAME"], [31, 41, "PHONE"]]}
+{"text": "Sumit Thakur aur Ali ka joint account hai", "spans": [[0, 12, "NAME"], [17, 20, "NAME"]]}
+{"text": "account 564961886915 me paisa nahi aaya", "spans": [[8, 20, "ACCOUNT"]]}
+{"text": "sir Hardik here, statement bhejo vinay@rediffmail.com pe", "spans": [[4, 10, "NAME"], [33, 53, "EMAIL"]]}
+{"text": "sir Jyoti Ansari here, statement bhejo suresh.ansari63@gmail.com pe", "spans": [[4, 16, "NAME"], [39, 64, "EMAIL"]]}
+{"text": "DOB: 18 aug 1985, naam: Arif", "spans": [[5, 16, "DOB"], [24, 28, "NAME"]]}
+{"text": "a/c no 17372360045 ifsc ICIC0056168 pe neft kiya tha", "spans": [[7, 18, "ACCOUNT"], [24, 35, "IFSC"]]}
+{"text": "mera aadhaar 6808 5312 1234 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "Neeraj Kumar aur anita naidu ka joint account hai", "spans": [[0, 12, "NAME"], [17, 28, "NAME"]]}
+{"text": "payment 22/05/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "PAN card number RMDPV1985D hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "upi anil@oksbi se payment fail ho gaya", "spans": [[4, 14, "UPI"]]}
+{"text": "ye charge 8849 kis baat ka hai", "spans": []}
+{"text": "call me on 67512 52378 after 5 pm", "spans": [[11, 22, "PHONE"]]}
+{"text": "padma madam ne bola tha 2 din me ho jayega", "spans": [[0, 5, "NAME"]]}
+{"text": "card number 4603-1049-4040-7771 pe galat charge laga hai", "spans": [[12, 31, "CARD"]]}
+{"text": "upi aarti_bose69@upi se payment fail ho gaya", "spans": [[4, 20, "UPI"]]}
+{"text": "mera aadhaar 702076924824 update nahi ho raha", "spans": [[13, 25, "AADHAAR"]]}
+{"text": "Jyoti Mukherjee aur Lokesh Joshi ka joint account hai", "spans": [[0, 15, "NAME"], [20, 32, "NAME"]]}
+{"text": "PAN card number ZTDPK3938A hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "nominee ka naam Ali Kaur hai", "spans": [[16, 24, "NAME"]]}
+{"text": "shweta iyer ji se baat karni hai loan ke liye", "spans": [[0, 11, "NAME"]]}
+{"text": "Mohit Bose aur kavita jain ka joint account hai", "spans": [[0, 10, "NAME"], [15, 26, "NAME"]]}
+{"text": "mere bhai sumit sen ka account band ho gaya hai", "spans": [[10, 19, "NAME"]]}
+{"text": "ghar shift ho gaya hai, ab house no 249, Vikas Puri, Noida 638025 me rehta hu", "spans": [[27, 65, "ADDRESS"]]}
+{"text": "PAN card number ywzpa0246h hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "kajal@oksbi pe refund bhej do", "spans": [[0, 11, "UPI"]]}
+{"text": "date of birth 2-9-1996 hai", "spans": [[14, 22, "DOB"]]}
+{"text": "main Seema bol raha hoon village rajendra nagar, dist delhi se", "spans": [[5, 10, "NAME"], [25, 59, "ADDRESS"]]}
+{"text": "a/c no 235024626606112 ifsc KKBK0566804 pe neft kiya tha", "spans": [[7, 22, "ACCOUNT"], [28, 39, "IFSC"]]}
+{"text": "javedreddy42@upi pe refund bhej do", "spans": [[0, 16, "UPI"]]}
+{"text": "mera naam suraj hai aur mera number 07496581944 hai", "spans": [[10, 15, "NAME"], [36, 47, "PHONE"]]}
+{"text": "a/c no 49845304000 ifsc KKBK0275222 pe neft kiya tha", "spans": [[7, 18, "ACCOUNT"], [24, 35, "IFSC"]]}
+{"text": "ye charge 79870 kis baat ka hai", "spans": []}
+{"text": "mera naam biju joshi hai aur mera number 07603060455 hai", "spans": [[10, 20, "NAME"], [41, 52, "PHONE"]]}
+{"text": "nominee ka naam sanjeev gupta hai", "spans": [[16, 29, "NAME"]]}
+{"text": "Kapil Kumar aur anil ghosh ka joint account hai", "spans": [[0, 11, "NAME"], [16, 26, "NAME"]]}
+{"text": "arun more madam ne bola tha 2 din me ho jayega", "spans": [[0, 9, "NAME"]]}
+{"text": "payment 04/10/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "payal ne kal call kiya tha branch se", "spans": [[0, 5, "NAME"]]}
+{"text": "mera loan 55553 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "ye charge 23142 kis baat ka hai", "spans": []}
+{"text": "Dear team, this is SNEHA SHAH from flat 711, Andheri East, Bhopal - 138117", "spans": [[19, 29, "NAME"], [35, 74, "ADDRESS"]]}
+{"text": "mera address hai sector 12", "spans": [[17, 26, "ADDRESS"]]}
+{"text": "nominee ka naam bharti pawar hai", "spans": [[16, 28, "NAME"]]}
+{"text": "deepak agarwal se poocho usko pata hai", "spans": [[0, 14, "NAME"]]}
+{"text": "mera loan 52945 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "Hello, I am AJAY SHAIKH. My registered mobile is 802-984-1333", "spans": [[12, 23, "NAME"], [49, 61, "PHONE"]]}
+{"text": "guarantor sheetal mukherjee, phone 06341314492", "spans": [[10, 27, "NAME"], [35, 46, "PHONE"]]}
+{"text": "transaction id 757647979279 fail dikha raha hai", "spans": []}
+{"text": "transaction id 070040597283352 fail dikha raha hai", "spans": []}
+{"text": "upi senthil@upi se payment fail ho gaya", "spans": [[4, 15, "UPI"]]}
+{"text": "account 97675885134 me paisa nahi aaya", "spans": [[8, 19, "ACCOUNT"]]}
+{"text": "naya pata house no 361, salt lake, gwalior 715894 update kar do", "spans": [[10, 49, "ADDRESS"]]}
+{"text": "OTP 155348 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "date of birth 23-2-1995 hai", "spans": [[14, 23, "DOB"]]}
+{"text": "main Nikhil Desai bol raha hoon petrol pump ke paas, gali no 1, Bhopal se", "spans": [[5, 17, "NAME"], [32, 70, "ADDRESS"]]}
+{"text": "PAN card number ZRGPA4005G hai mera", "spans": [[16, 26, "PAN"]]}
+{"text": "OTP 544228 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "agent Farhana Das ne galat jaankari di", "spans": [[6, 17, "NAME"]]}
+{"text": "jatinshaikh60@oksbi pe refund bhej do", "spans": [[0, 19, "UPI"]]}
+{"text": "nominee ka naam Subrata hai", "spans": [[16, 23, "NAME"]]}
+{"text": "guarantor SHEETAL, phone 60906 82618", "spans": [[10, 17, "NAME"], [25, 36, "PHONE"]]}
+{"text": "Hello, I am yogesh. My registered mobile is 9804458268", "spans": [[12, 18, "NAME"], [44, 54, "PHONE"]]}
+{"text": "naya pata makaan no 795, railway station ke saamne, Surat update kar do", "spans": [[10, 57, "ADDRESS"]]}
+{"text": "aadhaar number 3179-4443-1594 aur pan FXHPS6472C link karna hai", "spans": [[15, 29, "AADHAAR"], [38, 48, "PAN"]]}
+{"text": "card number 5148-4695-9554-2134 pe galat charge laga hai", "spans": [[12, 31, "CARD"]]}
+{"text": "mera 61791 06577 number band hai, naya 90512 44404 hai", "spans": [[5, 16, "PHONE"], [39, 50, "PHONE"]]}
+{"text": "naya pata house no 458, Rajendra Nagar, Indore 477717 update kar do", "spans": [[10, 53, "ADDRESS"]]}
+{"text": "payment 28/06/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "OTP 976616 aa raha hai par login nahi ho raha", "spans": []}
+{"text": "mera loan 80678 ka approve hua par paisa nahi aaya", "spans": []}
+{"text": "Partha se poocho usko pata hai", "spans": [[0, 6, "NAME"]]}
+{"text": "upi seema.kumar@okhdfcbank se payment fail ho gaya", "spans": [[4, 26, "UPI"]]}
+{"text": "guarantor bablu pawar, phone 999-040-1840", "spans": [[10, 21, "NAME"], [29, 41, "PHONE"]]}
+{"text": "EMI 65421 rupaye do baar kat gaya", "spans": []}
+{"text": "Rahul madam ne bola tha 2 din me ho jayega", "spans": [[0, 5, "NAME"]]}
+{"text": "saurabh_khan@ybl pe refund bhej do", "spans": [[0, 16, "UPI"]]}
+{"text": "main Vivek bol raha hoon bus stand ke peeche, karol bagh, mumbai se", "spans": [[5, 10, "NAME"], [25, 64, "ADDRESS"]]}
+{"text": "karankhan@okhdfcbank pe refund bhej do", "spans": [[0, 20, "UPI"]]}
+{"text": "sir Pramod here, statement bhejo debashish.thakur30@gmail.com pe", "spans": [[4, 10, "NAME"], [33, 61, "EMAIL"]]}
+{"text": "sir Asif Bose here, statement bhejo zoya.kulkarni96@yahoo.co.in pe", "spans": [[4, 13, "NAME"], [36, 63, "EMAIL"]]}
+{"text": "please deliver card to near sarkari school, Karol Bagh, Agra", "spans": [[23, 60, "ADDRESS"]]}
+{"text": "date of birth 05/03/1990 hai", "spans": [[14, 24, "DOB"]]}
+{"text": "Joseph Rao se poocho usko pata hai", "spans": [[0, 10, "NAME"]]}
+{"text": "mera aadhaar 2524 1347 7636 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "credit card 4245-1000-4065-0918 kho gaya hai", "spans": [[12, 31, "CARD"]]}
+{"text": "mera aadhaar 5061 5207 3465 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "main sanjeev bol raha hoon makaan no 661, bus stand ke saamne, nagpur se", "spans": [[5, 12, "NAME"], [27, 69, "ADDRESS"]]}
+{"text": "mere bhai shaji verma ka account band ho gaya hai", "spans": [[10, 21, "NAME"]]}
+{"text": "please deliver card to H.No. 106, Street 12, Salt Lake, Nagpur", "spans": [[23, 62, "ADDRESS"]]}
+{"text": "vivek kulkarni ka loan reject ho gaya, reason batao", "spans": [[0, 14, "NAME"]]}
+{"text": "Dear team, this is sneha devi from rajendra nagar", "spans": [[19, 29, "NAME"], [35, 49, "ADDRESS"]]}
+{"text": "mera address hai makaan no 769, petrol pump ke saamne, bhopal", "spans": [[17, 61, "ADDRESS"]]}
+{"text": "account 89664696531683 me paisa nahi aaya", "spans": [[8, 22, "ACCOUNT"]]}
+{"text": "account 79928168502899 me paisa nahi aaya", "spans": [[8, 22, "ACCOUNT"]]}
+{"text": "date of birth 24-4-1976 hai", "spans": [[14, 23, "DOB"]]}
+{"text": "seema_dubey@okhdfcbank pe refund bhej do", "spans": [[0, 22, "UPI"]]}
+{"text": "date of birth 1-11-1981 hai", "spans": [[14, 23, "DOB"]]}
+{"text": "order number 398526211101667 ka refund kab aayega", "spans": []}
+{"text": "mera 06927048624 number band hai, naya +91 8000505665 hai", "spans": [[5, 16, "PHONE"], [39, 53, "PHONE"]]}
+{"text": "mera aadhaar 3128 8191 4364 update nahi ho raha", "spans": [[13, 27, "AADHAAR"]]}
+{"text": "mera naam Pawan hai aur mera number 69519 02245 hai", "spans": [[10, 15, "NAME"], [36, 47, "PHONE"]]}
+{"text": "DOB: 23 april 1990, naam: bharti", "spans": [[5, 18, "DOB"], [26, 32, "NAME"]]}
+{"text": "credit card 6081356929350101 kho gaya hai", "spans": [[12, 28, "CARD"]]}
+{"text": "Sheetal Jain aur Akhil Yadav ka joint account hai", "spans": [[0, 12, "NAME"], [17, 28, "NAME"]]}
+{"text": "mere bhai seema roy ka account band ho gaya hai", "spans": [[10, 19, "NAME"]]}
+{"text": "irfan more ne kal call kiya tha branch se", "spans": [[0, 10, "NAME"]]}
+{"text": "payment 02/08/2026 ko kiya tha abhi tak update nahi hua", "spans": []}
+{"text": "naya pata Rajendra Nagar update kar do", "spans": [[10, 24, "ADDRESS"]]}
+{"text": "pankaj@ybl pe refund bhej do", "spans": [[0, 10, "UPI"]]}
+{"text": "call me on 7102097608 after 5 pm", "spans": [[11, 21, "PHONE"]]}
+{"text": "ye charge 81825 kis baat ka hai", "spans": []}
+{"text": "main shaji shah bol raha hoon makaan no 33, sarkari school ke saamne, jaipur se", "spans": [[5, 15, "NAME"], [30, 76, "ADDRESS"]]}

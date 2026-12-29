@@ -1,0 +1,61 @@
+# Hand-written messages, written BEFORE the detector. Never used for training or tuning.
+bhai mera naam <NAME>sandeep yadav</NAME> h, no <PHONE>9812345670</PHONE> pe call krwa do pls
+<NAME>Asha</NAME> ne call kiya tha kal, unhone bola refund aa jayega
+mujhe asha hai ki aap jaldi reply karoge
+pooja ke din bhi aapka office khula tha kya?
+<NAME>Pooja</NAME> madam se baat hui thi branch me, unhone form bharwaya
+ghar ka pata hai <ADDRESS>hanuman mandir ke peeche, gali no 4, sitapur road, lucknow</ADDRESS>
+mera card <CARD>4539 1488 0343 6467</CARD> block kar do turant!!
+aadhar <AADHAAR>2345 6789 0124</AADHAAR> link nahi ho raha mere account se
+EMI do baar kat gaya, amount 5400 hai, transaction id 402918273645
+sir <NAME>imtiyaz</NAME> bol raha hu <ADDRESS>azamgarh</ADDRESS> se, loan ka status batao
+upi id <UPI>rinku.verma88@okaxis</UPI> pe paisa nahi aaya
+Nominee change karna hai, naya nominee meri wife <NAME>Sunita Devi</NAME> hai
+khushi ki baat hai ki loan approve ho gaya
+<NAME>Khushi</NAME> meri beti hai uska account kholna hai
+My father <NAME>Late Shri Harbhajan Singh</NAME> had an FD in your bank
+HDFC wale bol rahe hai ki NOC aap doge
+Bajaj Finance ka loan close kar diya maine march me
+<NAME>Rahul Bajaj</NAME> naam se account hai, check kijiye
+PAN <PAN>BNZPM2501F</PAN> galat link hai, sahi wala update karo
+mail kr dena <EMAIL>neha_k.1994@rediffmail.com</EMAIL> pe statement
+account number <ACCOUNT>50100234567812</ACCOUNT> ifsc <IFSC>HDFC0001234</IFSC> me transfer karna tha
+suraj nikalne se pehle ATM band rehta hai kya
+delivery wala bola address galat hai, sahi address: <ADDRESS>flat 302, sai krupa apartment, near dmart, baner, pune 411045</ADDRESS>
+<NAME>Md Shahnawaz Alam</NAME>, <PHONE>+91-98765-43210</PHONE>, KYC pending dikha raha
+helpline 1800 266 4332 pe koi uthata nahi
+OTP 483920 aaya tha par expire ho gaya
+kal <NAME>gurpreet</NAME> paaji ne cheque diya tha 25000 ka, bounce ho gaya
+main <NAME>T. Venkatesh</NAME>, <ADDRESS>Door No 8-2-293, Jubilee Hills, Hyderabad</ADDRESS> me rehta hoon
+umeed hai problem solve ho jayegi
+kiran aayi hai ek, shayad loan mil jaye
+<NAME>Kiran</NAME> se poochh lo, usi ne documents diye the
+phone number hai <PHONE>98 765 432 10</PHONE> , whatsapp bhi isi pe hai
+number likho <PHONE>nau aath saat chhe paanch chaar teen do ek shunya</PHONE>
+mera DOB <DOB>14/08/1992</DOB> galat likha hai system me
+janam tithi <DOB>3 march 1987</DOB> hai, passbook me 1978 likha hai
+last payment 14/08/2026 ko kiya tha
+EMI due date 5 tarikh hai par 3 ko kat gaya
+<NAME>Lalrinpuii</NAME> from <ADDRESS>Chanmari, Aizawl</ADDRESS>, my passbook is not updated
+<NAME>Bhupen Kalita</NAME> here, guwahati branch wala staff help nahi karta
+flipkart ka refund 7 din se atka hai order id OD42918273645123
+<NAME>Priyanka</NAME> aur <NAME>Vikas</NAME> dono joint holder hai is account me
+bijli bill 3421 rs jama kiya, consumer no 7845123690 receipt nahi mili
+vikas ke naam pe sarkar kuch nahi karti lol
+ye <NAME>anand</NAME> kaun hai jisne mere account se 2000 nikale
+bahut anand aaya aapki service se, 5 star
+gaadi ka loan chahiye 8 lakh ka, interest rate kya hai
+<NAME>Meenakshi Sundaram</NAME> sir, plot no 17, wo purana ghar bech diya
+pata: <ADDRESS>s/o ramdhari, gram post belwa, thana sadar, zila deoria</ADDRESS>
+customer care se <NAME>Deepika</NAME> boli 24 ghante me ho jayega
+deepak jalane ka time ho gaya diwali offer kab aayega
+<NAME>रमेश कुमार</NAME> मेरा नाम है, नंबर <PHONE>9988776655</PHONE>
+मेरा खाता बंद क्यों कर दिया
+paytm pe <PHONE>8800123456</PHONE> se bheja tha 1500 rs, utr 628374651928
+<NAME>jyoti</NAME> beti ka scholarship <ACCOUNT>32145678901</ACCOUNT> me aana tha sbi khata
+app crash ho raha hai login karte hi, version 4.12.3
+credit limit badha do 50000 se 1 lakh
+<EMAIL>contact.ayaan@protonmail.com</EMAIL> mera naya email hai purana hata do
+<NAME>Xavier D'Souza</NAME>, <ADDRESS>14 Hill Road, Bandra West, Mumbai</ADDRESS>. Please courier the chequebook
+mere pados me <NAME>chintu</NAME> rehta hai uska bhi same problem hai
+prem se baat karo customer se, itna gussa kyu

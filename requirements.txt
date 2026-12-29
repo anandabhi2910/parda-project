@@ -1,0 +1,7 @@
+python-crfsuite==0.9.12
+wordfreq==3.1.1
+cryptography==50.0.1
+fastapi==0.170.2
+uvicorn==0.55.0
+httpx==0.29.0
+pytest==9.1.1
