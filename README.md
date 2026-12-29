@@ -6,7 +6,8 @@ Hides personal details in Hinglish/English text before it goes to an outside LLM
                                       private table (encrypted, one per chat)
 
 ## Run
-    python -m venv .venv && source .venv/bin/activate
+    # Needs Python 3.11 or newer
+    conda create -n parda python=3.13 -y && conda activate parda
     pip install -r requirements.txt
     python -m pytest -q
     PARDA_KEYS=demo:my-secret uvicorn --factory parda.gateway:create_app --port 8000
